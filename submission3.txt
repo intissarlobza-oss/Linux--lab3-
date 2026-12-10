@@ -1,0 +1,56 @@
+LINUX AND SHELL LAB 3
+Homework: Process Detective
+
+Q1:
+PID: 6944
+PPID: 4979
+Parent process name: Not obtained.
+
+Q2:
+Top processes shown:
+bash, ps, git, bash, git-remote-https.
+
+Q3:
+Number of processes: 7.
+
+Q4-Q5:
+Not completed.
+
+Q6:
+Started three sleep 120 background jobs.
+Listed jobs and terminated job number 2.
+
+Q7:
+sleep 200
+Ctrl+Z
+bg
+fg
+Ctrl+C
+
+Q8:
+Created procinfo.sh.
+Tested with bash, nonexistent, and no argument.
+The bash detection test was unsuccessful.
+
+Q9:
+Root disk usage: 100%.
+Home directory size: 282K.
+
+Q10:
+Created homework3 with three text files.
+Created homework3.tar.gz.
+Listed, deleted, extracted, and verified the files.
+
+Q11:
+A zombie process is a terminated process whose parent has not read its exit status.
+
+Q12:
+Ctrl+C terminates a foreground process.
+Ctrl+Z suspends a foreground process.
+bg resumes a job in the background.
+fg brings a job to the foreground.
+
+Q13:
+A process starts with fork, then runs.
+It may sleep while waiting.
+Finally, it becomes terminated.
